@@ -7,11 +7,8 @@ This project presents an interactive Sales Performance Dashboard developed using
 
 ## 🖼️ Dashboard Preview
 
-<p align="center">
-  <img src="images/sales-performance-dashboard.png" 
-       alt="Sales Performance Dashboard"
-       width="100%">
-</p>
+<img width="951" height="504" alt="image" src="https://github.com/user-attachments/assets/4d352b28-5e69-471b-a5fc-e89df2af397f" />
+
 
 ## 📈 Key Performance Indicators (KPIs)
 
