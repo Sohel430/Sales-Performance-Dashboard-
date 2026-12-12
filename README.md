@@ -44,11 +44,4 @@ This project presents an interactive Sales Performance Dashboard developed using
 
 The main objective of this project is to analyze sales data, identify business trends, evaluate product performance, and provide meaningful insights for better business decision-making.
 
-## 👨‍💻 Created By
 
-**MD SOHEL RANA**
-
-Business Studies Graduate | Data Analytics Enthusiast
-
-[GitHub](https://github.com/Sohel430)
-/
